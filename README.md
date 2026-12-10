@@ -131,4 +131,4 @@ assets/sponsor-qr.png       赞赏码
 
 ## 授权
 
-本仓库暂未附 LICENSE 文件。如需商用或二次分发，请先联系作者确认。
+本仓库以 MIT License 发布，详见 [LICENSE](LICENSE)。
